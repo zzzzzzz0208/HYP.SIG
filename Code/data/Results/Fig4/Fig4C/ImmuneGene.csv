@@ -1,0 +1,76 @@
+Genes,Pathway,Function
+HLA-DQB1,Atigen Presentation,N/A
+MICA,Atigen Presentation,N/A
+HLA-A,Atigen Presentation,N/A
+HLA-DQB2,Atigen Presentation,N/A
+MICB,Atigen Presentation,N/A
+HLA-B,Atigen Presentation,N/A
+HLA-DPA1,Atigen Presentation,N/A
+HLA-DQA1,Atigen Presentation,N/A
+HLA-DRB1,Atigen Presentation,N/A
+HLA-DPB1,Atigen Presentation,N/A
+HLA-DRA,Atigen Presentation,N/A
+HLA-DQA2,Atigen Presentation,N/A
+HLA-C,Atigen Presentation,N/A
+HLA-DRB5,Atigen Presentation,N/A
+ICAM1,Cell adhesion,Stimulatory
+ITGB2,Cell adhesion,Stimulatory
+SELP,Cell adhesion,Stimulatory
+BTN3A2,Co-inhibitor,Stimulatory
+C10orf54,Co-inhibitor,Inhibitory
+SLAMF7,Co-inhibitor,Inhibitory
+PDCD1LG2,Co-inhibitor,N/A
+CD276,Co-inhibitor,Inhibitory
+BTN3A1,Co-inhibitor,Stimulatory
+CD274,Co-inhibitor,Inhibitory
+VTCN1,Co-inhibitor,Inhibitory
+CD80,Co-stimulator,Stimulatory
+ICOSLG,Co-stimulator,Stimulatory
+CD28,Co-stimulator,Stimulatory
+VEGFB,ligand,Inhibitory
+TGFB1,ligand,Inhibitory
+CCL5,ligand,Stimulatory
+IFNA1,ligand,Stimulatory
+CD70,ligand,Stimulatory
+IL4,ligand,Inhibitory
+TNFSF4,ligand,Stimulatory
+IFNA2,ligand,Stimulatory
+IL2,ligand,Stimulatory
+IL10,ligand,Inhibitory
+CX3CL1,ligand,Stimulatory
+TNFSF9,ligand,Stimulatory
+TNF,ligand,Stimulatory
+IL12A,ligand,Stimulatory
+IFNG,ligand,Stimulatory
+CXCL9,ligand,Stimulatory
+IL13,ligand,Inhibitory
+IL1A,ligand,Stimulatory
+CD40LG,ligand,Stimulatory
+IL1B,ligand,Stimulatory
+CXCL10,ligand,Stimulatory
+VEGFA,ligand,Inhibitory
+ARG1,Other,Inhibitory
+GZMA,Other,Stimulatory
+PRF1,Other,Stimulatory
+ENTPD1,Other,Stimulatory
+HMGB1,Other,Stimulatory
+IDO1,Other,Inhibitory
+TNFRSF4,Receptor,Stimulatory
+KIR2DL3,Receptor,Inhibitory
+BTLA,Receptor,Inhibitory
+TNFRSF14,Receptor,Stimulatory
+ADORA2A,Receptor,Inhibitory
+CTLA4,Receptor,Inhibitory
+TNFRSF18,Receptor,Stimulatory
+IL2RA,Receptor,Stimulatory
+HAVCR2,Receptor,Inhibitory
+PDCD1,Receptor,Inhibitory
+TIGIT,Receptor,Inhibitory
+TNFRSF9,Receptor,Stimulatory
+ICOS,Receptor,Stimulatory
+TLR4,Receptor,Stimulatory
+CD27,Receptor,Stimulatory
+LAG3,Receptor,Inhibitory
+CD40,Receptor,Stimulatory
+KIR2DL1,Receptor,Inhibitory
+EDNRB,Receptor,Inhibitory

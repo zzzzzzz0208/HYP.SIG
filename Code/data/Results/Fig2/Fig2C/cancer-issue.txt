@@ -1,0 +1,34 @@
+cancer	issue
+BRCA	Breast
+CESC	CESC
+OV	Ovary
+UCEC	Uterus
+UCS	Uterus
+SARC	SARC
+SKCM	Skin
+MESO	MESO
+UVM	Eye
+GBM	Brain
+LGG	Brain
+THCA	Thyroid
+PAAD	PAAD
+PCPG	Adrenal gland
+ACC	Adrenal gland
+COAD	Colon
+READ	Colon
+LUSC	Lung
+LUAD	Lung
+CHOL	CHOL
+LIHC	Liver
+HNSC	Head and neck
+STAD	Stomach
+ESCA	ESCA
+KIRC	Kidney
+KIRP	Kidney
+KICH	Kidney
+THYM	THYM
+DLBC	immune
+LAML	immune
+BLCA	BLCA
+PRAD	Prostate
+TGCT	TGCT

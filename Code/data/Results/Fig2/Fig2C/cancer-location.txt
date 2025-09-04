@@ -1,0 +1,34 @@
+cancer	location
+BRCA	Female reproductive organ
+CESC	Female reproductive organ
+OV	Female reproductive organ
+UCEC	Female reproductive organ
+UCS	Female reproductive organ
+SARC	Soft Tissue
+SKCM	Soft Tissue
+MESO	Soft Tissue
+UVM	unknow1
+GBM	unknow1
+LGG	unknow1
+THCA	Secretory gland
+PAAD	Secretory gland
+PCPG	Secretory gland
+ACC	Secretory gland
+COAD	unknow2
+READ	unknow2
+LUSC	unknow2
+LUAD	unknow2
+CHOL	Hepatobiliary system
+LIHC	Hepatobiliary system
+HNSC	unknow3
+STAD	Digestive system
+ESCA	Digestive system
+KIRC	unknow4
+KIRP	unknow4
+KICH	unknow4
+THYM	Hematopoietic and immune
+DLBC	Hematopoietic and immune
+LAML	Hematopoietic and immune
+BLCA	Male genitourinary system
+PRAD	Male genitourinary system
+TGCT	Male genitourinary system
